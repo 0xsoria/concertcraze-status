@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T08:56:38.322018+00:00",
-  "report_date": "2026-12-04",
+  "checked_at": "2026-12-05T16:31:24.496140+00:00",
+  "report_date": "2026-12-05",
   "healthy": true,
   "endpoint": "https://api.concertcraze.app/healthz"
 }
